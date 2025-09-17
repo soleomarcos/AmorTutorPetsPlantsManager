@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "582649918799",
+    "project_id": "pet-n-plant-manager",
+    "storage_bucket": "pet-n-plant-manager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582649918799:android:4626c654cd37fe3d9f813a",
+        "android_client_info": {
+          "package_name": "pet.plantmanager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "582649918799-tgd494fn15jke4braf8qrvmb99gp3v2v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlJy71tPG6iUQfcqOYDhzcHEj0f2SFHhg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "582649918799-tgd494fn15jke4braf8qrvmb99gp3v2v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Amor Tutor - Pets &amp; Plants Manager</string>
+    <string name="title_pets_plants">Pets & Plants</string>
+    <string name="title_calendar">Calendar</string>
+    <string name="title_moments">Moments</string>
+    <string name="title_settings">Settings</string>
+    
+    <!-- Pets/Plants creation -->
+    <string name="hint_pet_name">Pet/Plant name</string>
+    <string name="hint_pet_type">Type (dog, cat, plant...)</string>
+    
+    <!-- Common -->
+    <string name="button_save">Save</string>
+    <string name="button_cancel">Cancel</string>
+</resources>

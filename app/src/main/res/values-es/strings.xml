@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Amor Tutor - Gestor de Mascotas y Plantas</string>
+    <string name="title_pets_plants">Mascotas y Plantas</string>
+    <string name="title_calendar">Calendario</string>
+    <string name="title_moments">Momentos</string>
+    <string name="title_settings">Ajustes</string>
+    <string name="hint_pet_name">Nombre de mascota/planta</string>
+    <string name="hint_pet_type">Tipo (perro, gato, planta...)</string>
+    <string name="button_save">Guardar</string>
+    <string name="button_cancel">Cancelar</string>
+</resources>
